@@ -1,5 +1,5 @@
 Produtos na loja: 343
-Produtos no catalogo: 239
+Produtos no catalogo: 231
 
 Categorias que ficaram:
   Batons: 23
@@ -12,7 +12,7 @@ Categorias que ficaram:
   Perfume Feminino: 12
   Prontos para Presentear: 22
   Sabonetes: 17
-  Tupperware.: 36
+  Tupperware.: 28
   para o corpo: 1
 
 Produtos SEM descricao persuasiva (11):
@@ -100,7 +100,7 @@ Removidos:
     - Vela Comestível Sorvete Quente Sabor Sensação 30g
     - Venda Preta Com Pelúcia
     - Vibrador Ponto G Com Formato Golfinho Aveludado
-  arquivado: 29
+  arquivado: 37
     - Presente Natura Nosso Humor Colônia Feminina e Masculina.
     - Body Splash Limão Siciliano e Flor de Gardênia 200ml
     - Body Splash Cereja e Avelã 200ml
@@ -112,6 +112,7 @@ Removidos:
     - Body Spray Egeo Original 100ml
     - Body Splash Tododia Jambo Rosa e Flor de Caju 200 ml
     - Bolsa Transversal
+    - Burger Express Kit 7 Peças
     - Caixa de Sabonete Alecrim e Sálvia 5x90g
     - Colônia infantil Mickey Mouse 150ml
     - Colônia infantil Spider-man 70ml
@@ -126,10 +127,17 @@ Removidos:
     - Esfoliante em creme para o corpo Macadâmia 200ml
     - Essencial Deo Parfum Atrai Feminino 100ml
     - Forma Mágica 1L Sobremesas que Encantam
+    - Funil Tupperware - Azul
     - Humor Próprio Deo Corporal 100ml
+    - Kit Barbie com 10 peças
+    - Porta Tudo Coração 10L Organização com Amor
     - Sabonete em barra limão siciliano e flor de gardenia 5x90g
     - Sabonete liquido ameixa e flor de baunilha 300ml
+    - Saladeira 6,5L Azul Tiffany Tampa Preta
     - Speedy Chef 1,2L Receitas Sem Complicação
+    - Tupper Caixa Coração 3,7L Organização que Transmite Carinho
+    - Tupper Caixa Receitas 3,7L
+    - Tupper Caixa Receitas Plus 6,5L
   palavra bloqueada: 5
     - Sabonete íntimo Barbatimão e Flor de Algodão 200ml
     - Sabonete Íntimo Morango 200ml
