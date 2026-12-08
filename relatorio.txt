@@ -29,78 +29,10 @@ Produtos SEM descricao persuasiva (11):
     - 12569601 - Bruma Facial Energizante Flor de Gengibre e Tangerina 100ml
 
 Removidos:
-  categoria intima: 70
+  arquivado: 57
     - Chocolate Do Amor Excitante 1 und, 5g Afrodisíaco.
     - Fantasia Comestível Enfermeira Sabor Morango.
     - Gel Hidratante Beijável Babasoul  Frutas Vermelhas 280ml
-    - Vibrador Líquido Power Shock 15ml
-    - Bubble Vibes Gel 3 Em 1 Desliza Vibra Aquece 120g Linha Premium.
-    - Gel Deslizante Lubrificante Deborah Secco 120g Linha Premium.
-    - Suculenta Gel Deslizante Merengue Calianer 110g Linha Premium.
-    - Óleo Corporal Para Massagem 120ml aroma de uva.
-    - Lis-In Gold Gel Anestésico 30G  Linha Premium.
-    - Anestésico Sete Sensações 25g
-    - Algema De Metal Com Pelúcia
-    - Aromatizante Sedenta por Garganta 15ml
-    - Bolinha Adstringente Lacradinha 3und.
-    - Bolinha Excitante Power Shock 220v De Tesão
-    - Bolinha Excitantes Dragão Chinês
-    - Bolinha Retardante Pika Turbo 3und.
-    - Bolinhas Fucional Facilitador De Orgasmos Climax Com 3un.
-    - Bolinhas Hot Xana Loka 2 undi.
-    - Bolinhas Sensoriais Tesão na Raba 3 unidades.
-    - Calcinha Tailandesa Premium
-    - Calcinha Tailandesa Que Brilha No Escuro Plus Size
-    - Desodorante Íntimo Fragrância Afrodisíaca Secret Glamour 166ml
-    - Ducha Higiênica Unissex 89ml
-    - Energético Afrodisíaco Tesão de Touro 10ml
-    - Energético Afrodisíaco Tesão de Vaca 10ml
-    - Energético Afrodisíaco Tesão De Vaca 20ml
-    - Excitante Japonês Super Hot 3g Secret Love
-    - Excitante Masculino Volumão 25g
-    - Excitante Unissex Caldeirão Da Vibração 15g Poções
-    - Funcional Anal Rebelde sem Calça 15g
-    - Gel Adstringente Poção Da Virgem 15g Poções
-    - Gel Afrodisíaco Hot Comigo Ninguém Pode 15g
-    - Gel Beijável Lambida Dos Deuses 15g Poções
-    - Gel Beijável Lambida Dos Deuses 15g Poções
-    - Gel Beijável Xupa Rôla 15g
-    - Gel Beijável Xupa Xana 15g
-    - Gel Estimulante Pinto Loko 15g
-    - Gel Estimulante PPk Louca 15g Poções
-    - Gel Excitante Feminino Trepadeira 15g
-    - Gel Excitante Ice Raspadinha 15g
-    - Gel Excitante Pinta Clima 15g
-    - Gel Excitante Sedenta Por Tesão 18g
-    - Gel Excitante Sedenta Safada 18g
-    - Gel Facilitador Vo-Da-Ku 15g Poções
-    - Gel Funcional Anal Kuloko 15g
-    - Gel Funcional Hot Ice e Vibra Xana Loka 15g
-    - Gel Térmico Comestível Menta 15ml
-    - Gel Térmico Comestível Morango 15ml
-    - Gel Térmico Gozo Mágico 15g Poções
-    - Gloss Labial Babaloo Ice Cereja 4ml
-    - Gloss Labial Babaloo Ice Melancia 4ml
-    - Gloss Labial Babaloo Ice Tutti-Frutti 4ml
-    - Hidratante Para Virilha E Corpo Sweet Glow 320ml
-    - Jogo Dados Toque Do Cupido 3 Unid. Diversão Ao Cubo
-    - Jogo Duelo Do Prazer Picante Diversão Ao Cubo
-    - Lubrificante Intimo Neutro 50g
-    - Lubrificante Love Bubbalove Menta 60g
-    - Masturbador Egg Magical Twister
-    - Melzinho Do Amor Trepe Honey 8ml
-    - Mini Fantasia Body Emergência.
-    - Pasocá sabor caramelo salgado 10g
-    - Perfume Masculino Phero Aroma 15ml
-    - Plug Anal Dourado com Pingente tam:M
-    - Plug Anal Prata com Rosa tam:P
-    - Pomada Excitante Oriental 4g
-    - Prolongador De Ereção Poção Do Tempo 15g Poções
-    - Vela Comestível Sorvete Quente leitinho trufado 30g
-    - Vela Comestível Sorvete Quente Sabor Sensação 30g
-    - Venda Preta Com Pelúcia
-    - Vibrador Ponto G Com Formato Golfinho Aveludado
-  arquivado: 37
     - Presente Natura Nosso Humor Colônia Feminina e Masculina.
     - Body Splash Limão Siciliano e Flor de Gardênia 200ml
     - Body Splash Cereja e Avelã 200ml
@@ -110,7 +42,10 @@ Removidos:
     - Boticollection Cecita Colônia 100ml
     - Natura Homem Especiarias Colônia 100ml
     - Body Spray Egeo Original 100ml
+    - Algema De Metal Com Pelúcia
     - Body Splash Tododia Jambo Rosa e Flor de Caju 200 ml
+    - Bolinha Adstringente Lacradinha 3und.
+    - Bolinhas Sensoriais Tesão na Raba 3 unidades.
     - Bolsa Transversal
     - Burger Express Kit 7 Peças
     - Caixa de Sabonete Alecrim e Sálvia 5x90g
@@ -124,12 +59,24 @@ Removidos:
     - Creme hidratante corporal noz peca e cacau 400ml
     - Creme para mãos luva de silicone 75g
     - Creme para mãos luva de silicone óleo de coco 6em1  75g.
+    - Energético Afrodisíaco Tesão de Touro 10ml
+    - Energético Afrodisíaco Tesão de Vaca 10ml
+    - Energético Afrodisíaco Tesão De Vaca 20ml
     - Esfoliante em creme para o corpo Macadâmia 200ml
     - Essencial Deo Parfum Atrai Feminino 100ml
+    - Excitante Masculino Volumão 25g
     - Forma Mágica 1L Sobremesas que Encantam
+    - Funcional Anal Rebelde sem Calça 15g
     - Funil Tupperware - Azul
+    - Gel Beijável Xupa Rôla 15g
+    - Gel Beijável Xupa Xana 15g
+    - Gel Excitante Sedenta Por Tesão 18g
+    - Gel Excitante Sedenta Safada 18g
+    - Gel Térmico Comestível Morango 15ml
     - Humor Próprio Deo Corporal 100ml
     - Kit Barbie com 10 peças
+    - Pasocá sabor caramelo salgado 10g
+    - Perfume Masculino Phero Aroma 15ml
     - Porta Tudo Coração 10L Organização com Amor
     - Sabonete em barra limão siciliano e flor de gardenia 5x90g
     - Sabonete liquido ameixa e flor de baunilha 300ml
@@ -138,6 +85,59 @@ Removidos:
     - Tupper Caixa Coração 3,7L Organização que Transmite Carinho
     - Tupper Caixa Receitas 3,7L
     - Tupper Caixa Receitas Plus 6,5L
+    - Vela Comestível Sorvete Quente leitinho trufado 30g
+    - Vela Comestível Sorvete Quente Sabor Sensação 30g
+  categoria intima: 50
+    - Sacola Surpresa Audaciosa com produtos íntimos – Edição Especial
+    - Vibrador Líquido Power Shock 15ml
+    - Bubble Vibes Gel 3 Em 1 Desliza Vibra Aquece 120g Linha Premium.
+    - Gel Deslizante Lubrificante Deborah Secco 120g Linha Premium.
+    - Suculenta Gel Deslizante Merengue Calianer 110g Linha Premium.
+    - Óleo Corporal Para Massagem 120ml aroma de uva.
+    - Lis-In Gold Gel Anestésico 30G  Linha Premium.
+    - Anestésico Sete Sensações 25g
+    - Aromatizante Sedenta por Garganta 15ml
+    - Bolinha Excitante Power Shock 220v De Tesão
+    - Bolinha Excitantes Dragão Chinês
+    - Bolinha Retardante Pika Turbo 3und.
+    - Bolinhas Fucional Facilitador De Orgasmos Climax Com 3un.
+    - Bolinhas Hot Xana Loka 2 undi.
+    - Calcinha Tailandesa Premium
+    - Calcinha Tailandesa Que Brilha No Escuro Plus Size
+    - Desodorante Íntimo Fragrância Afrodisíaca Secret Glamour 166ml
+    - Ducha Higiênica Unissex 89ml
+    - Excitante Japonês Super Hot 3g Secret Love
+    - Excitante Unissex Caldeirão Da Vibração 15g Poções
+    - Gel Adstringente Poção Da Virgem 15g Poções
+    - Gel Afrodisíaco Hot Comigo Ninguém Pode 15g
+    - Gel Beijável Lambida Dos Deuses 15g Poções
+    - Gel Beijável Lambida Dos Deuses 15g Poções
+    - Gel Estimulante Pinto Loko 15g
+    - Gel Estimulante PPk Louca 15g Poções
+    - Gel Excitante Feminino Trepadeira 15g
+    - Gel Excitante Ice Raspadinha 15g
+    - Gel Excitante Pinta Clima 15g
+    - Gel Facilitador Vo-Da-Ku 15g Poções
+    - Gel Funcional Anal Kuloko 15g
+    - Gel Funcional Hot Ice e Vibra Xana Loka 15g
+    - Gel Térmico Gozo Mágico 15g Poções
+    - Gloss Labial Babaloo Ice Cereja 4ml
+    - Gloss Labial Babaloo Ice Melancia 4ml
+    - Gloss Labial Babaloo Ice Tutti-Frutti 4ml
+    - Hidratante Para Virilha E Corpo Sweet Glow 320ml
+    - Jogo Dados Toque Do Cupido 3 Unid. Diversão Ao Cubo
+    - Jogo Duelo Do Prazer Picante Diversão Ao Cubo
+    - Lubrificante Intimo Neutro 50g
+    - Lubrificante Love Bubbalove Menta 60g
+    - Masturbador Egg Magical Twister
+    - Melzinho Do Amor Trepe Honey 8ml
+    - Mini Fantasia Body Emergência.
+    - Plug Anal Dourado com Pingente tam:M
+    - Plug Anal Prata com Rosa tam:P
+    - Pomada Excitante Oriental 4g
+    - Prolongador De Ereção Poção Do Tempo 15g Poções
+    - Venda Preta Com Pelúcia
+    - Vibrador Ponto G Com Formato Golfinho Aveludado
   palavra bloqueada: 5
     - Sabonete íntimo Barbatimão e Flor de Algodão 200ml
     - Sabonete Íntimo Morango 200ml
