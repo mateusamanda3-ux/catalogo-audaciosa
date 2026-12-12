@@ -1,11 +1,11 @@
-Produtos na loja: 343
-Produtos no catalogo: 231
+Produtos na loja: 342
+Produtos no catalogo: 230
 
 Categorias que ficaram:
   Batons: 23
   Body Splash: 21
   Creme para o corpo: 20
-  Infantil: 21
+  Infantil: 20
   Masculino: 23
   Outros: 22
   Para o Rosto: 21
