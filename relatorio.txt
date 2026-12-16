@@ -1,5 +1,5 @@
-Produtos na loja: 342
-Produtos no catalogo: 230
+Produtos na loja: 341
+Produtos no catalogo: 229
 
 Categorias que ficaram:
   Batons: 23
@@ -8,7 +8,7 @@ Categorias que ficaram:
   Infantil: 20
   Masculino: 23
   Outros: 22
-  Para o Rosto: 21
+  Para o Rosto: 20
   Perfume Feminino: 12
   Prontos para Presentear: 22
   Sabonetes: 17
