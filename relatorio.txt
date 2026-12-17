@@ -1,18 +1,18 @@
 Produtos na loja: 341
-Produtos no catalogo: 229
+Produtos no catalogo: 221
 
 Categorias que ficaram:
   Batons: 23
-  Body Splash: 21
-  Creme para o corpo: 20
-  Infantil: 20
-  Masculino: 23
+  Body Splash: 20
+  Creme para o corpo: 19
+  Infantil: 19
+  Masculino: 20
   Outros: 22
-  Para o Rosto: 20
+  Para o Rosto: 19
   Perfume Feminino: 12
   Prontos para Presentear: 22
   Sabonetes: 17
-  Tupperware.: 28
+  Tupperware.: 27
   para o corpo: 1
 
 Produtos SEM descricao persuasiva (11):
@@ -29,18 +29,22 @@ Produtos SEM descricao persuasiva (11):
     - 12569601 - Bruma Facial Energizante Flor de Gengibre e Tangerina 100ml
 
 Removidos:
-  arquivado: 57
+  arquivado: 65
     - Chocolate Do Amor Excitante 1 und, 5g Afrodisíaco.
     - Fantasia Comestível Enfermeira Sabor Morango.
     - Gel Hidratante Beijável Babasoul  Frutas Vermelhas 280ml
     - Presente Natura Nosso Humor Colônia Feminina e Masculina.
     - Body Splash Limão Siciliano e Flor de Gardênia 200ml
     - Body Splash Cereja e Avelã 200ml
+    - Body Splash Chá De Camomila Com Lavanda 200ml
     - Floratta Blue Colônia 75ml
     - Floratta Red Blossom Colônia 75ml
     - Essencial Supreme Feminino Deo Parfum 100ml
     - Boticollection Cecita Colônia 100ml
+    - Colônia Biografia inspire masculino 25ml
+    - Colônia Kaiak Urbe 100ml
     - Natura Homem Especiarias Colônia 100ml
+    - Desodorante antitranspirante aerossol Eudora H 125ml/75g
     - Body Spray Egeo Original 100ml
     - Algema De Metal Com Pelúcia
     - Body Splash Tododia Jambo Rosa e Flor de Caju 200 ml
@@ -49,11 +53,13 @@ Removidos:
     - Bolsa Transversal
     - Burger Express Kit 7 Peças
     - Caixa de Sabonete Alecrim e Sálvia 5x90g
+    - Caneca Térmica importada com Tampa cor Azul
     - Colônia infantil Mickey Mouse 150ml
     - Colônia infantil Spider-man 70ml
     - Creme Facial Hidratação Noturna 100g 5 em 1
     - Creme hidratante corporal ameixa e flor de baunilha 400ml
     - Creme hidratante corporal cereja e avela 400ml
+    - Creme hidratante corporal cha de camomila com lavanda  400ml
     - Creme hidratante corporal energia 400ml
     - Creme hidratante corporal flor de pessego e jasmim 400ml
     - Creme hidratante corporal noz peca e cacau 400ml
@@ -75,12 +81,14 @@ Removidos:
     - Gel Térmico Comestível Morango 15ml
     - Humor Próprio Deo Corporal 100ml
     - Kit Barbie com 10 peças
+    - Kit Mini Combate Oleosidade Skin.Q  3 Itens
     - Pasocá sabor caramelo salgado 10g
     - Perfume Masculino Phero Aroma 15ml
     - Porta Tudo Coração 10L Organização com Amor
     - Sabonete em barra limão siciliano e flor de gardenia 5x90g
     - Sabonete liquido ameixa e flor de baunilha 300ml
     - Saladeira 6,5L Azul Tiffany Tampa Preta
+    - Shower Gel Infantil 2 Em 1 Cabelo E Corpo Quasar Next 200ml
     - Speedy Chef 1,2L Receitas Sem Complicação
     - Tupper Caixa Coração 3,7L Organização que Transmite Carinho
     - Tupper Caixa Receitas 3,7L
