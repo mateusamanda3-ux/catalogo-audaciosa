@@ -1,5 +1,5 @@
 Produtos na loja: 341
-Produtos no catalogo: 221
+Produtos no catalogo: 219
 
 Categorias que ficaram:
   Batons: 23
@@ -9,9 +9,9 @@ Categorias que ficaram:
   Masculino: 20
   Outros: 22
   Para o Rosto: 19
-  Perfume Feminino: 12
+  Perfume Feminino: 11
   Prontos para Presentear: 22
-  Sabonetes: 17
+  Sabonetes: 16
   Tupperware.: 27
   para o corpo: 1
 
@@ -29,7 +29,7 @@ Produtos SEM descricao persuasiva (11):
     - 12569601 - Bruma Facial Energizante Flor de Gengibre e Tangerina 100ml
 
 Removidos:
-  arquivado: 65
+  arquivado: 67
     - Chocolate Do Amor Excitante 1 und, 5g Afrodisíaco.
     - Fantasia Comestível Enfermeira Sabor Morango.
     - Gel Hidratante Beijável Babasoul  Frutas Vermelhas 280ml
@@ -40,6 +40,7 @@ Removidos:
     - Floratta Blue Colônia 75ml
     - Floratta Red Blossom Colônia 75ml
     - Essencial Supreme Feminino Deo Parfum 100ml
+    - Colônia Kriska Delírio 100ml
     - Boticollection Cecita Colônia 100ml
     - Colônia Biografia inspire masculino 25ml
     - Colônia Kaiak Urbe 100ml
@@ -87,6 +88,7 @@ Removidos:
     - Porta Tudo Coração 10L Organização com Amor
     - Sabonete em barra limão siciliano e flor de gardenia 5x90g
     - Sabonete liquido ameixa e flor de baunilha 300ml
+    - Sabonete liquido kaiak feminino 200ml
     - Saladeira 6,5L Azul Tiffany Tampa Preta
     - Shower Gel Infantil 2 Em 1 Cabelo E Corpo Quasar Next 200ml
     - Speedy Chef 1,2L Receitas Sem Complicação
