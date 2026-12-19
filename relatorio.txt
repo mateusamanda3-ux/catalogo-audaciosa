@@ -1,4 +1,4 @@
-Produtos na loja: 341
+Produtos na loja: 340
 Produtos no catalogo: 218
 
 Categorias que ficaram:
@@ -98,8 +98,7 @@ Removidos:
     - Tupper Caixa Receitas Plus 6,5L
     - Vela Comestível Sorvete Quente leitinho trufado 30g
     - Vela Comestível Sorvete Quente Sabor Sensação 30g
-  categoria intima: 50
-    - Sacola Surpresa Audaciosa com produtos íntimos – Edição Especial
+  categoria intima: 49
     - Vibrador Líquido Power Shock 15ml
     - Bubble Vibes Gel 3 Em 1 Desliza Vibra Aquece 120g Linha Premium.
     - Gel Deslizante Lubrificante Deborah Secco 120g Linha Premium.
