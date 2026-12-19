@@ -1,5 +1,5 @@
 Produtos na loja: 341
-Produtos no catalogo: 219
+Produtos no catalogo: 218
 
 Categorias que ficaram:
   Batons: 23
@@ -10,7 +10,7 @@ Categorias que ficaram:
   Outros: 22
   Para o Rosto: 19
   Perfume Feminino: 11
-  Prontos para Presentear: 22
+  Prontos para Presentear: 21
   Sabonetes: 16
   Tupperware.: 27
   para o corpo: 1
@@ -29,11 +29,12 @@ Produtos SEM descricao persuasiva (11):
     - 12569601 - Bruma Facial Energizante Flor de Gengibre e Tangerina 100ml
 
 Removidos:
-  arquivado: 67
+  arquivado: 68
     - Chocolate Do Amor Excitante 1 und, 5g Afrodisíaco.
     - Fantasia Comestível Enfermeira Sabor Morango.
     - Gel Hidratante Beijável Babasoul  Frutas Vermelhas 280ml
     - Presente Natura Nosso Humor Colônia Feminina e Masculina.
+    - Kit La Victorie Intense: Body Spray 100ml + Sabonete Líquido 200ml
     - Body Splash Limão Siciliano e Flor de Gardênia 200ml
     - Body Splash Cereja e Avelã 200ml
     - Body Splash Chá De Camomila Com Lavanda 200ml
