@@ -1,14 +1,14 @@
 Produtos na loja: 340
-Produtos no catalogo: 218
+Produtos no catalogo: 221
 
 Categorias que ficaram:
   Batons: 23
   Body Splash: 20
   Creme para o corpo: 19
-  Infantil: 19
-  Masculino: 20
-  Outros: 22
-  Para o Rosto: 19
+  Infantil: 20
+  Masculino: 23
+  Outros: 20
+  Para o Rosto: 20
   Perfume Feminino: 11
   Prontos para Presentear: 21
   Sabonetes: 16
@@ -29,7 +29,7 @@ Produtos SEM descricao persuasiva (11):
     - 12569601 - Bruma Facial Energizante Flor de Gengibre e Tangerina 100ml
 
 Removidos:
-  arquivado: 68
+  arquivado: 65
     - Chocolate Do Amor Excitante 1 und, 5g Afrodisíaco.
     - Fantasia Comestível Enfermeira Sabor Morango.
     - Gel Hidratante Beijável Babasoul  Frutas Vermelhas 280ml
@@ -43,10 +43,7 @@ Removidos:
     - Essencial Supreme Feminino Deo Parfum 100ml
     - Colônia Kriska Delírio 100ml
     - Boticollection Cecita Colônia 100ml
-    - Colônia Biografia inspire masculino 25ml
-    - Colônia Kaiak Urbe 100ml
     - Natura Homem Especiarias Colônia 100ml
-    - Desodorante antitranspirante aerossol Eudora H 125ml/75g
     - Body Spray Egeo Original 100ml
     - Algema De Metal Com Pelúcia
     - Body Splash Tododia Jambo Rosa e Flor de Caju 200 ml
@@ -67,6 +64,8 @@ Removidos:
     - Creme hidratante corporal noz peca e cacau 400ml
     - Creme para mãos luva de silicone 75g
     - Creme para mãos luva de silicone óleo de coco 6em1  75g.
+    - Desodorante antitranspirante aerosol Egeo Dolce 75g/125ml
+    - Desodorante Antitraspirante Aerossol Ptotect and beauty 90g/150ml
     - Energético Afrodisíaco Tesão de Touro 10ml
     - Energético Afrodisíaco Tesão de Vaca 10ml
     - Energético Afrodisíaco Tesão De Vaca 20ml
@@ -83,7 +82,6 @@ Removidos:
     - Gel Térmico Comestível Morango 15ml
     - Humor Próprio Deo Corporal 100ml
     - Kit Barbie com 10 peças
-    - Kit Mini Combate Oleosidade Skin.Q  3 Itens
     - Pasocá sabor caramelo salgado 10g
     - Perfume Masculino Phero Aroma 15ml
     - Porta Tudo Coração 10L Organização com Amor
@@ -91,7 +89,6 @@ Removidos:
     - Sabonete liquido ameixa e flor de baunilha 300ml
     - Sabonete liquido kaiak feminino 200ml
     - Saladeira 6,5L Azul Tiffany Tampa Preta
-    - Shower Gel Infantil 2 Em 1 Cabelo E Corpo Quasar Next 200ml
     - Speedy Chef 1,2L Receitas Sem Complicação
     - Tupper Caixa Coração 3,7L Organização que Transmite Carinho
     - Tupper Caixa Receitas 3,7L
